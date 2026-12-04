@@ -1,0 +1,16 @@
+# MATLAB / Simulink build and cache files
+*.asv
+*.autosave
+*.slxc
+*.mex*
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*.mat~
+codegen/
+.DS_Store
+
+# outputs written by the scripts
+matlab/figures/
+matlab/results/
+matlab/mg_caseA_sim.slx
