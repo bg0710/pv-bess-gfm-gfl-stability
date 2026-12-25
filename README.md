@@ -1,6 +1,6 @@
 # Small-Signal Stability of PV–BESS Microgrids with Grid-Forming / Grid-Following Inverters
 
-**Bhargab Gogoi** · M.Tech (Smart Electric Grid), NIT Warangal · Term paper, *Microgrid Dynamics and Control*, 2026
+**Bhargab Gogoi** and **Aarhan Aadib Hussain** · M.Tech (Smart Electric Grid), NIT Warangal · Group term paper, *Microgrid Dynamics and Control*, 2026
 
 Project page: https://bg0710.github.io/projects/pv-bess.html
 
@@ -106,7 +106,7 @@ Averaged inverter models (no PWM or sampling delay), ideal DC links, balanced ne
 If you use this work, please cite:
 
 ```
-B. Gogoi, "Small-Signal Stability of PV–BESS Microgrids with Grid-Forming/Grid-Following
+B. Gogoi and A. A. Hussain, "Small-Signal Stability of PV–BESS Microgrids with Grid-Forming/Grid-Following
 Inverters," Term paper, Microgrid Dynamics and Control, M.Tech (Smart Electric Grid),
 National Institute of Technology Warangal, 2026.
 ```
